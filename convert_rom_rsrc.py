@@ -259,7 +259,7 @@ def write_arr2c(src, basename, primitive, f):
 
 def write_ioprp(arr, f):
 	items = [dic["name"] for dic in arr]
-	if "RESET" in items or "ROMDIR" in items or "" in items:
+	if "RESET" in items or "ROMDIR" in items or "EXTINFO" in items or "" in items:
 		raise Exception("currently unhandled")
 	if len(list(set(sorted(items)))) != len(items):
 		raise Exception("currently unhandled")
